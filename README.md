@@ -1,6 +1,13 @@
 # reunote
 
-> 中文说明：[README.zh-CN.md](README.zh-CN.md)
+[![CI](https://img.shields.io/github/actions/workflow/status/JinyanShao/reunote/ci.yml?branch=main&label=CI)](https://github.com/JinyanShao/reunote/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/JinyanShao/reunote)](https://github.com/JinyanShao/reunote/releases)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Tauri](https://img.shields.io/badge/Tauri-2.x-24C8D8?logo=tauri&logoColor=white)](https://v2.tauri.app/)
+[![Rust](https://img.shields.io/badge/Rust-1.82%2B-orange?logo=rust&logoColor=white)](https://www.rust-lang.org/)
+[![macOS](https://img.shields.io/badge/macOS-13%2B-000000?logo=apple&logoColor=white)](https://github.com/JinyanShao/reunote/releases)
+
+> 中文说明：[README.zh-CN.md](README.zh-CN.md) · [Architecture](docs/architecture.md) · [AI Setup](docs/ai-setup.md) · [Changelog](CHANGELOG.md) · [Contributing](CONTRIBUTING.md)
 
 A local-first infinite-canvas notebook for macOS. **No account, no login, no cloud
 sync** — every note, attachment and setting stays in a SQLite file on your own Mac.
@@ -8,6 +15,8 @@ sync** — every note, attachment and setting stays in a SQLite file on your own
 It borrows the free canvas from OneNote, block-based rich text from Notion,
 backlinks from Obsidian and pressure ink from GoodNotes, and puts them in one
 application that never asks you to sign in.
+
+![reunote infinite-canvas workspace](docs/images/canvas-preview.png)
 
 - **Stack** — React 18 + TypeScript + Vite + Tailwind + TipTap in a Tauri 2
   (Rust) shell, SQLite via rusqlite
@@ -19,7 +28,7 @@ application that never asks you to sign in.
 
 ## Install
 
-1. Open `output/reunote-v1.0.0-macOS-universal.dmg`
+1. Download the latest archive from [GitHub Releases](https://github.com/JinyanShao/reunote/releases) (or build locally into `output/`)
 2. Drag **reunote** into Applications
 3. **The first launch only:** right-click the app → **Open**, then confirm
    **Open** in the dialog

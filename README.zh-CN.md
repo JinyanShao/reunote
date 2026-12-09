@@ -1,17 +1,25 @@
 # reunote
 
-> English: [README.md](README.md)
+[![CI](https://img.shields.io/github/actions/workflow/status/JinyanShao/reunote/ci.yml?branch=main&label=CI)](https://github.com/JinyanShao/reunote/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/JinyanShao/reunote)](https://github.com/JinyanShao/reunote/releases)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Tauri](https://img.shields.io/badge/Tauri-2.x-24C8D8?logo=tauri&logoColor=white)](https://v2.tauri.app/)
+[![Rust](https://img.shields.io/badge/Rust-1.82%2B-orange?logo=rust&logoColor=white)](https://www.rust-lang.org/)
+[![macOS](https://img.shields.io/badge/macOS-13%2B-000000?logo=apple&logoColor=white)](https://github.com/JinyanShao/reunote/releases)
 
+> English: [README.md](README.md) · [架构文档](docs/architecture.md) · [AI 配置指南](docs/ai-setup.md) · [更新日志](CHANGELOG.md) · [参与贡献](CONTRIBUTING.md)
 
 本地优先的 macOS 自由画布笔记本。**无需注册、无需登录、不联网同步**，所有笔记、附件和设置只保存在你自己的 Mac 上。
 
 参考了 OneNote 的自由画布、Notion 的块式富文本、Obsidian 的双向链接、GoodNotes 的手绘墨迹，把它们合成一个不需要账号的本地应用。
 
+![reunote 自由画布工作区](docs/images/canvas-preview.png)
+
 ---
 
 ## 安装
 
-1. 打开 `output/reunote-v1.0.0-macOS-universal.dmg`
+1. 从 [GitHub Releases](https://github.com/JinyanShao/reunote/releases) 下载最新版本（或本地构建到 `output/`）
 2. 把「reunote」拖到「应用程序」
 3. **首次打开**：在「应用程序」里 **右键点击 → 打开**，然后在弹窗里再点一次「打开」
 
