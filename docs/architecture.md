@@ -33,4 +33,4 @@
 - `commands.rs`: Tauri command handlers exposed to the frontend.
 - `db.rs`: Bundled SQLite (`rusqlite`) schema, migrations, full-library queries, tags, backlinks, and version snapshots.
 - `files.rs`: Local attachment storage (`attachments/`) and `.jinyanbak` backup archive handling.
-- `ai.rs`: Direct `reqwest` HTTP client streaming SSE responses back to the WebView over a Tauri `Channel`, keeping API keys and endpoints in the Rust layer.
+- `ai.rs`: Direct `reqwest` HTTP client streaming SSE responses back to the WebView over a Tauri `Channel`. API keys are stored in local SQLite and sent between the WebView and Rust over Tauri IPC for settings management; outbound HTTP requests originate from the Rust layer directly to the configured endpoint.

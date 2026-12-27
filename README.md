@@ -243,8 +243,10 @@ src-tauri/src/
   paths rather than bitmaps
 - **Formulas** — KaTeX  **PDF** — pdf.js  **Markdown** — marked / turndown
 - **Storage** — SQLite (rusqlite, bundled), so the library is one portable file
-- **AI forwarding** — reqwest with SSE streamed back to the frontend over a
-  Tauri channel, which keeps keys and endpoints out of the WebView
+- **AI forwarding** — `reqwest` with SSE streamed back to the frontend over a
+  Tauri channel. API keys are stored in local SQLite and passed between the
+  WebView and Rust over Tauri IPC for configuration; outbound AI requests are
+  sent directly from the Rust layer to your configured endpoint
 
 ## Licence
 
